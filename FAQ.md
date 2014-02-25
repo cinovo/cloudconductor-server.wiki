@@ -6,7 +6,7 @@ Yes, it will. E.g. CloudConductor already is used within AWS.
 ######**Which operating systems are supported?**
 The CloudConductor itself is useable in any environment providing java.
 For the hosts there are currently the following CloudConductor-Agents available:
- - [RedHat CloudConductor-Agent](http://)
+ - [RedHat CloudConductor-Agent](https://github.com/cinovo/cloudconductor-agent-redhat)
 
 Other Clients may be released in the future or can be build using the [CloudConductor-Agent API](http://).  
 Since the REST API consists of some HTTP calls, it's very easy to create new Clients.
