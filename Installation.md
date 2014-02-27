@@ -23,7 +23,7 @@ Please Modify the `CONFIGSERVER` and `YUMPATH` variables, with `CONFIGSERVER` be
 
 ### CloudConductor-Agent
 1. Install or unpack the provided packages on your system. By default, the CloudConductor-Agent can be found at `/opt/cloudconductor-agent/`
-2. Provide the template name and the url of your CloudConductor within the env.sh file at `/home/core/env.sh`   
+2. Provide the template name and the url of your CloudConductor within the env.sh file at `/opt/cloudconductor-agent/` an example is contained within the agent.   
 	`CONFIGSERVER_URL`: the url and port of the CloudConductor, e.g. `localhost:8090`  
     `TEMPLATE_NAME`: the name of the template the host should use, e.g. `TEMPLATE_A`
 3. Start the CloudConductor-Agent
