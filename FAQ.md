@@ -8,7 +8,7 @@ The CloudConductor itself is useable in any environment providing java.
 For the hosts there are currently the following CloudConductor-Agents available:
  - [RedHat CloudConductor-Agent](https://github.com/cinovo/cloudconductor-agent-redhat)
 
-Other Clients may be released in the future or can be build using the [CloudConductor-Agent API](http://).  
+Other Clients may be released in the future or can be build using the CloudConductor-Agent API.  
 Since the REST API consists of some HTTP calls, it's very easy to create new Clients.
 
 ######**What is a template**
