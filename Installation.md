@@ -1,3 +1,7 @@
+### Source
+The RPM packages for CloudConductor can be found at the official yum-repo. (http://yum.cloudconductor.net/)
+Just install it with: `wget -O /etc/yum.repos.d/cloudconductor.repo http://yum.cloudconductor.net/cloudconductor.repo`
+
 ### CloudConductor
 1. Install or unpack the provided packages on your system. By default, the CloudConductor can be found at `/opt/cloudconductor/`
 2. Modify the `cloudconductor.properties` to provide your database and login information:  
