@@ -1,7 +1,6 @@
 ######**Will CloudConductor run in a cloud environment?**
 Yes, it will. E.g. CloudConductor already is used within AWS. 
-- [CloudConductor AMI](http://)
-- [CloudConductor-Agent AMI](http://)
+See [Fast start using AWS ec2](EC2Start) for a short install instruction
 
 ######**Which operating systems are supported?**
 The CloudConductor itself is useable in any environment providing java.
