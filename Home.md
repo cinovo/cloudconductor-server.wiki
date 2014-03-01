@@ -4,3 +4,4 @@ Welcome to the cloudconductor-server wiki!
 * [How it works](How-It-works)
 * [How To Contribute](Contribute)
 * [FAQ](FAQ)
+* [Fast start using AWS ec2](EC2Start)
