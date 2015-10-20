@@ -5,4 +5,4 @@ Welcome to the cloudconductor-server wiki!
 * [How To Contribute](Contribute)
 * [FAQ](FAQ)
 * [Fast start using AWS ec2](EC2Start)
-* [Planned UI features for CloudConductor 3.0](cc3)
+* [Planned UI features for CloudConductor 3.0](Planned-UI-features-for-CloudConductor-3.0)
